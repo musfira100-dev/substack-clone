@@ -1,0 +1,573 @@
+{
+ "CATEGORIES": [
+  "All",
+  "Top Bestsellers",
+  "Technology",
+  "Culture",
+  "Finance & Crypto",
+  "Politics",
+  "Literature",
+  "Science & Health",
+  "Food & Drink",
+  "Sports",
+  "Music & Film",
+  "Philosophy",
+  "Business",
+  "Design",
+  "History",
+  "Humor",
+  "Podcasts",
+  "Fiction"
+ ],
+ "articles": [
+  {
+   "id": 1,
+   "featured": true,
+   "bestseller": true,
+   "tier": "Free",
+   "category": "Culture",
+   "publication": "The Margins & Meaning",
+   "author": "Clara Vance",
+   "authorInitials": "CV",
+   "avatarBg": "bg-amber-100 text-amber-900",
+   "verified": true,
+   "timestamp": "2 hours ago",
+   "readTime": "11 min read",
+   "hasAudio": true,
+   "audioDuration": "14:20",
+   "title": "Why Slow Reading Is Becoming the Ultimate Intellectual Luxury",
+   "subtitle": "In an internet engineered for three-second dopamine loops, sitting with a 4,000-word essay isn’t nostalgia—it’s cognitive self-defense.",
+   "excerpt": "Walk into any independent bookshop on a Sunday morning and you will notice something quietly radical: people are leaving their phones in their coat pockets and reading long, unbroken blocks of print.",
+   "coverTheme": "from-amber-100 via-orange-50 to-stone-100",
+   "coverAccent": "#D97706",
+   "likes": 1842,
+   "restacks": 412,
+   "comments": [
+    {
+     "author": "Tariq Mahmood",
+     "time": "1h ago",
+     "text": "This captures why I cancelled three social feeds and moved my morning routine to newsletters."
+    },
+    {
+     "author": "Elena Rostova",
+     "time": "42m ago",
+     "text": "The distinction between information snacking and deep synthesis is spot on."
+    }
+   ],
+   "fullContent": [
+    "Walk into any independent bookshop on a Sunday morning and you will notice something quietly radical: people are leaving their phones in their coat pockets and reading long, unbroken blocks of print.",
+    "For the past fifteen years, the dominant assumption in digital media was that attention spans were permanently shrinking. Publishers chopped paragraphs into single sentences, inserted jarring subheadings every ninety words, and optimized every headline for outrage.",
+    "Yet a counter-movement has steadily gathered force. Across independent newsletters, print journals, and essay collections, readers are demonstrating an appetite for depth, nuance, and intellectual patience that algorithmic feeds failed to anticipate.",
+    "When you read an essay written directly for subscribers rather than advertisers, the tone changes immediately. There is no need for artificial cliffhangers or manufactured polarization. The writer trusts the reader to follow a complex argument from premise to conclusion.",
+    "Slow reading is not a retreat from modernity. Rather, it is how we reclaim the mental space required to form original thoughts in an era of automated consensus."
+   ]
+  },
+  {
+   "id": 2,
+   "featured": false,
+   "bestseller": true,
+   "tier": "Free",
+   "category": "Technology",
+   "publication": "Silicon & Craft",
+   "author": "Marcus Chen",
+   "authorInitials": "MC",
+   "avatarBg": "bg-blue-100 text-blue-900",
+   "verified": true,
+   "timestamp": "4 hours ago",
+   "readTime": "9 min read",
+   "hasAudio": true,
+   "audioDuration": "11:05",
+   "title": "The Quiet Return of Small, Opinionated Software Tools",
+   "subtitle": "Why solo engineers and tiny studios are out-shipping bloated enterprise suites by focusing on speed, taste, and keyboard-first workflows.",
+   "excerpt": "Something remarkable happened when cloud infrastructure became cheap and AI lowered boilerplate friction: individual craftspeople started building tools that actually feel joyful to use.",
+   "coverTheme": "from-sky-100 via-indigo-50 to-slate-100",
+   "coverAccent": "#2563EB",
+   "likes": 1295,
+   "restacks": 288,
+   "comments": [
+    {
+     "author": "Devon Brooks",
+     "time": "2h ago",
+     "text": "Sub-50ms interactions change how you think while working. Great breakdown."
+    }
+   ],
+   "fullContent": [
+    "Something remarkable happened when cloud infrastructure became cheap and AI lowered boilerplate friction: individual craftspeople started building tools that actually feel joyful to use.",
+    "For a decade, software design was dominated by committee-driven enterprise checklists. Every product tried to become an all-in-one operating system, burying core functionality beneath seven layers of settings menus.",
+    "Today’s most beloved tools take the opposite approach. They are fast, local-first, and unapologetically opinionated. Instead of trying to please every procurement department, they obsess over typography, latency, and intuitive defaults."
+   ]
+  },
+  {
+   "id": 3,
+   "featured": false,
+   "bestseller": true,
+   "tier": "Paid",
+   "category": "Finance & Crypto",
+   "publication": "Capital & Macro",
+   "author": "Dr. Aris Thorne",
+   "authorInitials": "AT",
+   "avatarBg": "bg-emerald-100 text-emerald-900",
+   "verified": true,
+   "timestamp": "6 hours ago",
+   "readTime": "14 min read",
+   "hasAudio": true,
+   "audioDuration": "16:40",
+   "title": "Understanding the New Industrial Geography of Global Supply Chains",
+   "subtitle": "From Southeast Asian semiconductor packaging to North American grid bottlenecks—where real capital expenditure is flowing this decade.",
+   "excerpt": "For thirty years, global finance optimized almost exclusively for just-in-time efficiency. Now, resilience and energy density are rewriting balance sheets worldwide.",
+   "coverTheme": "from-emerald-100 via-teal-50 to-stone-100",
+   "coverAccent": "#059669",
+   "likes": 940,
+   "restacks": 194,
+   "comments": [],
+   "fullContent": [
+    "For thirty years, global finance optimized almost exclusively for just-in-time efficiency. Now, resilience and energy density are rewriting balance sheets worldwide.",
+    "Look closely at industrial capital expenditure across emerging manufacturing hubs and you will see a structural shift: physical infrastructure—transformers, high-voltage transmission, port automation—has become the primary constraint on digital growth."
+   ]
+  },
+  {
+   "id": 4,
+   "featured": false,
+   "bestseller": false,
+   "tier": "Free",
+   "category": "Philosophy",
+   "publication": "The Stoic Porch",
+   "author": "Prof. Julian Vance",
+   "authorInitials": "JV",
+   "avatarBg": "bg-stone-200 text-stone-900",
+   "verified": true,
+   "timestamp": "7 hours ago",
+   "readTime": "10 min read",
+   "hasAudio": true,
+   "audioDuration": "12:15",
+   "title": "What Montaigne Knew About Uncertainty That Modern Productivity Gurus Miss",
+   "subtitle": "Four hundred years ago, a retired magistrate locked himself in a tower library and invented the personal essay by admitting what he didn’t know.",
+   "excerpt": "When Michel de Montaigne had the motto “Que sais-je?” (What do I know?) carved into the ceiling beams of his study, he wasn’t expressing despair—he was claiming intellectual freedom.",
+   "coverTheme": "from-stone-200 via-amber-50 to-orange-50",
+   "coverAccent": "#78716C",
+   "likes": 1620,
+   "restacks": 390,
+   "comments": [],
+   "fullContent": [
+    "When Michel de Montaigne had the motto “Que sais-je?” (What do I know?) carved into the ceiling beams of his study, he wasn’t expressing despair—he was claiming intellectual freedom.",
+    "Modern self-improvement culture demands rigid certainty: five-year roadmaps, morning checklists, and optimized habits. Montaigne embraced contradiction, curiosity, and humane self-observation."
+   ]
+  },
+  {
+   "id": 5,
+   "featured": false,
+   "bestseller": true,
+   "tier": "Free",
+   "category": "Literature",
+   "publication": "Commonplace Book",
+   "author": "Nadia Al-Mansoor",
+   "authorInitials": "NA",
+   "avatarBg": "bg-rose-100 text-rose-900",
+   "verified": true,
+   "timestamp": "9 hours ago",
+   "readTime": "7 min read",
+   "hasAudio": false,
+   "audioDuration": "",
+   "title": "On Keeping a Paper Notebook in an Age of Infinite Digital Archives",
+   "subtitle": "What happens to memory when we stop copying passages by hand and start bookmarking links we never revisit.",
+   "excerpt": "My shelves hold nineteen clothbound notebooks filled with crooked handwriting, train tickets, and half-finished paragraphs. None of them are searchable—and that is precisely why they work.",
+   "coverTheme": "from-rose-100 via-orange-50 to-amber-50",
+   "coverAccent": "#E11D48",
+   "likes": 2150,
+   "restacks": 530,
+   "comments": [
+    {
+     "author": "Samira Qureshi",
+     "time": "5h ago",
+     "text": "Handwriting forces you to filter what truly matters before the ink hits the page."
+    }
+   ],
+   "fullContent": [
+    "My shelves hold nineteen clothbound notebooks filled with crooked handwriting, train tickets, and half-finished paragraphs. None of them are searchable—and that is precisely why they work.",
+    "Digital bookmarking feels productive because it is frictionless. One click saves an entire book or essay into a folder. Yet frictionless saving often produces frictionless forgetting."
+   ]
+  },
+  {
+   "id": 6,
+   "featured": false,
+   "bestseller": false,
+   "tier": "Free",
+   "category": "Music & Film",
+   "publication": "Analog & Frame",
+   "author": "Theo Lindholm",
+   "authorInitials": "TL",
+   "avatarBg": "bg-indigo-100 text-indigo-900",
+   "verified": true,
+   "timestamp": "11 hours ago",
+   "readTime": "8 min read",
+   "hasAudio": true,
+   "audioDuration": "10:30",
+   "title": "Why 1970s Jazz-Fusion Records Sound Warmer Than Modern Mastering",
+   "subtitle": "Inside the tape saturation, room acoustics, and unhurried studio sessions that gave classic albums their three-dimensional depth.",
+   "excerpt": "Put on headphones and listen to a 1974 Fender Rhodes electric piano recorded onto two-inch analog tape: you can practically hear the air moving inside the studio.",
+   "coverTheme": "from-indigo-100 via-purple-50 to-pink-50",
+   "coverAccent": "#4F46E5",
+   "likes": 980,
+   "restacks": 210,
+   "comments": [],
+   "fullContent": [
+    "Put on headphones and listen to a 1974 Fender Rhodes electric piano recorded onto two-inch analog tape: you can practically hear the air moving inside the studio.",
+    "During the loudness wars of the 2000s, dynamic range was compressed to maximize radio punch. Today’s independent audiophile labels are rediscovering restraint and natural room ambience."
+   ]
+  },
+  {
+   "id": 7,
+   "featured": false,
+   "bestseller": false,
+   "tier": "Free",
+   "category": "Science & Health",
+   "publication": "Field Notes from Earth",
+   "author": "Dr. Kavita Patel",
+   "authorInitials": "KP",
+   "avatarBg": "bg-cyan-100 text-cyan-900",
+   "verified": true,
+   "timestamp": "1 day ago",
+   "readTime": "12 min read",
+   "hasAudio": true,
+   "audioDuration": "15:10",
+   "title": "The Hidden Acoustic World Beneath Coral Reefs and Kelp Forests",
+   "subtitle": "Marine bioacoustics is revealing how healthy oceans hum with symphony-like coordination—and how sound helps restore damaged ecosystems.",
+   "excerpt": "Lower a hydrophone beneath a thriving reef at dusk and the silence you expected vanishes into a crackling chorus of snapping shrimp, damselfish, and distant whales.",
+   "coverTheme": "from-cyan-100 via-sky-50 to-teal-50",
+   "coverAccent": "#0891B2",
+   "likes": 1120,
+   "restacks": 274,
+   "comments": [],
+   "fullContent": [
+    "Lower a hydrophone beneath a thriving reef at dusk and the silence you expected vanishes into a crackling chorus of snapping shrimp, damselfish, and distant whales.",
+    "For decades, marine biologists studied reefs primarily through visual surveys. Now, underwater acoustic monitoring shows that larval fish actually navigate toward healthy reefs by listening to their distinct acoustic signatures."
+   ]
+  },
+  {
+   "id": 8,
+   "featured": false,
+   "bestseller": true,
+   "tier": "Paid",
+   "category": "History",
+   "publication": "Silk Roads & Archives",
+   "author": "Dr. Omar Farooq",
+   "authorInitials": "OF",
+   "avatarBg": "bg-amber-200 text-amber-950",
+   "verified": true,
+   "timestamp": "1 day ago",
+   "readTime": "16 min read",
+   "hasAudio": true,
+   "audioDuration": "19:45",
+   "title": "The Medieval Observatories of Samarkand and Maragha That Mapped the Heavens",
+   "subtitle": "How astronomers, mathematicians, and instrument-makers built monumental stone sextants centuries before the telescope.",
+   "excerpt": "Standing before the giant subterranean meridian arc of Ulugh Beg’s observatory in Samarkand, one realizes that precision science has always relied on architectural ambition.",
+   "coverTheme": "from-amber-200 via-orange-100 to-yellow-50",
+   "coverAccent": "#B45309",
+   "likes": 1750,
+   "restacks": 480,
+   "comments": [],
+   "fullContent": [
+    "Standing before the giant subterranean meridian arc of Ulugh Beg’s observatory in Samarkand, one realizes that precision science has always relied on architectural ambition.",
+    "By compiling star catalogs with astonishing accuracy, these scholars bridged classical Greek geometry with early modern planetary astronomy."
+   ]
+  },
+  {
+   "id": 9,
+   "featured": false,
+   "bestseller": false,
+   "tier": "Free",
+   "category": "Sports",
+   "publication": "The Tactical Pitch",
+   "author": "Zayd Siddiqui",
+   "authorInitials": "ZS",
+   "avatarBg": "bg-lime-100 text-lime-900",
+   "verified": true,
+   "timestamp": "1 day ago",
+   "readTime": "9 min read",
+   "hasAudio": false,
+   "audioDuration": "",
+   "title": "How Data Analytics Transformed Test Cricket Captaincy and Field Placements",
+   "subtitle": "From pitch-map heatzones to reverse-swing matchup models—why modern five-day cricket is a chess match played at 145 km/h.",
+   "excerpt": "Watch a modern Test captain adjust a square-leg fielder by three paces before a specific bowler’s fourth over: behind that subtle gesture lies ten thousand balls of tracking data.",
+   "coverTheme": "from-lime-100 via-emerald-50 to-stone-100",
+   "coverAccent": "#4D7C0F",
+   "likes": 1340,
+   "restacks": 295,
+   "comments": [],
+   "fullContent": [
+    "Watch a modern Test captain adjust a square-leg fielder by three paces before a specific bowler’s fourth over: behind that subtle gesture lies ten thousand balls of tracking data.",
+    "Yet the best captains blend statistical probabilities with human intuition—reading fatigue, breeze direction, and batter temperament in real time."
+   ]
+  },
+  {
+   "id": 10,
+   "featured": false,
+   "bestseller": false,
+   "tier": "Free",
+   "category": "Business",
+   "publication": "Bootstrapped & Profitable",
+   "author": "Hannah Lindstrom",
+   "authorInitials": "HL",
+   "avatarBg": "bg-teal-100 text-teal-900",
+   "verified": true,
+   "timestamp": "2 days ago",
+   "readTime": "8 min read",
+   "hasAudio": true,
+   "audioDuration": "10:15",
+   "title": "The Quiet Rise of Calm, Profitable 10-Person Media & Software Companies",
+   "subtitle": "Why a growing generation of founders is skipping venture capital rounds to optimize for high margins, autonomy, and decades-long durability.",
+   "excerpt": "Not every great company needs to become a hyper-growth blitzscaling machine. When ten talented people own 100% of their business, every product decision gets sharper.",
+   "coverTheme": "from-teal-100 via-cyan-50 to-slate-100",
+   "coverAccent": "#0F766E",
+   "likes": 1510,
+   "restacks": 340,
+   "comments": [],
+   "fullContent": [
+    "Not every great company needs to become a hyper-growth blitzscaling machine. When ten talented people own 100% of their business, every product decision gets sharper.",
+    "Without pressure to manufacture artificial growth curves, calm companies invest directly in customer trust and craft."
+   ]
+  },
+  {
+   "id": 11,
+   "featured": false,
+   "bestseller": false,
+   "tier": "Free",
+   "category": "Fiction",
+   "publication": "The Sunday Novella",
+   "author": "Mireille Laurent",
+   "authorInitials": "ML",
+   "avatarBg": "bg-fuchsia-100 text-fuchsia-900",
+   "verified": true,
+   "timestamp": "2 days ago",
+   "readTime": "13 min read",
+   "hasAudio": true,
+   "audioDuration": "17:30",
+   "title": "The Watchmaker of Rue Oberkampf (Part I)",
+   "subtitle": "A serialized mystery set in a quiet Parisian courtyard where an antique chronometer arrives with an engraved date fifty years in the future.",
+   "excerpt": "Every Tuesday at four o’clock, Monsieur Delacroix wound the carriage clocks in the window, never expecting a brass pocket watch to arrive without a return address.",
+   "coverTheme": "from-fuchsia-100 via-rose-50 to-amber-50",
+   "coverAccent": "#A21CAF",
+   "likes": 1890,
+   "restacks": 420,
+   "comments": [],
+   "fullContent": [
+    "Every Tuesday at four o’clock, Monsieur Delacroix wound the carriage clocks in the window, never expecting a brass pocket watch to arrive without a return address.",
+    "Inside the hinged silver casing, beneath a delicate balance wheel still ticking steadily, was a single line etched in microscopic script."
+   ]
+  },
+  {
+   "id": 12,
+   "featured": false,
+   "bestseller": false,
+   "tier": "Free",
+   "category": "Humor",
+   "publication": "Slightly Unhinged",
+   "author": "Samir Kulkarni",
+   "authorInitials": "SK",
+   "avatarBg": "bg-yellow-100 text-yellow-900",
+   "verified": false,
+   "timestamp": "2 days ago",
+   "readTime": "5 min read",
+   "hasAudio": false,
+   "audioDuration": "",
+   "title": "An Honest Translation of Every Phrase Used in Corporate Calendar Invites",
+   "subtitle": "From “Quick sync” (45 minutes of existential dread) to “Let’s circle back offline” (never speak of this again).",
+   "excerpt": "If humanity ever achieves true artificial general intelligence, its first act will be declining a recurring Friday 4:30 PM “alignment touchpoint.”",
+   "coverTheme": "from-yellow-100 via-orange-50 to-amber-50",
+   "coverAccent": "#D97706",
+   "likes": 2640,
+   "restacks": 710,
+   "comments": [],
+   "fullContent": [
+    "If humanity ever achieves true artificial general intelligence, its first act will be declining a recurring Friday 4:30 PM “alignment touchpoint.”",
+    "“Per my last email” remains the most polite sword duel ever invented in modern office correspondence."
+   ]
+  }
+ ],
+ "WATCH_PUBLICATIONS": [
+  {
+   "id": "pub-1",
+   "name": "The Margins & Meaning",
+   "author": "Clara Vance",
+   "topic": "Culture",
+   "subs": "142K subscribers",
+   "initials": "CV",
+   "color": "bg-amber-100 text-amber-900",
+   "bio": "Essays on slow reading, attention, and independent media."
+  },
+  {
+   "id": "pub-2",
+   "name": "Silicon & Craft",
+   "author": "Marcus Chen",
+   "topic": "Technology",
+   "subs": "98K subscribers",
+   "initials": "MC",
+   "color": "bg-blue-100 text-blue-900",
+   "bio": "Software architecture, interface taste, and small tools."
+  },
+  {
+   "id": "pub-3",
+   "name": "Capital & Macro",
+   "author": "Dr. Aris Thorne",
+   "topic": "Finance & Crypto",
+   "subs": "84K subscribers",
+   "initials": "AT",
+   "color": "bg-emerald-100 text-emerald-900",
+   "bio": "Global supply chains, energy economics, and industrial policy."
+  },
+  {
+   "id": "pub-6",
+   "name": "Silk Roads & Archives",
+   "author": "Dr. Omar Farooq",
+   "topic": "History",
+   "subs": "61K subscribers",
+   "initials": "OF",
+   "color": "bg-amber-200 text-amber-950",
+   "bio": "Forgotten scientific history across Central and South Asia."
+  },
+  {
+   "id": "pub-7",
+   "name": "The Tactical Pitch",
+   "author": "Zayd Siddiqui",
+   "topic": "Sports",
+   "subs": "53K subscribers",
+   "initials": "ZS",
+   "color": "bg-lime-100 text-lime-900",
+   "bio": "Deep tactical breakdowns of cricket and world football."
+  },
+  {
+   "id": "pub-8",
+   "name": "The Sunday Novella",
+   "author": "Mireille Laurent",
+   "topic": "Fiction",
+   "subs": "77K subscribers",
+   "initials": "ML",
+   "color": "bg-fuchsia-100 text-fuchsia-900",
+   "bio": "Serialized literary mysteries delivered every Sunday morning."
+  }
+ ],
+ "PODCAST_EPISODES": [
+  {
+   "id": "pod-1",
+   "show": "Longform Conversations",
+   "host": "Sonia Kapoor",
+   "title": "Building Independent Media Without VC",
+   "duration": "48:12",
+   "sec": 2892,
+   "badge": "New Episode",
+   "bg": "from-amber-100 to-orange-100"
+  },
+  {
+   "id": "pod-2",
+   "show": "Silicon & Craft Audio",
+   "host": "Marcus Chen",
+   "title": "Why Latency Is the Soul of Software",
+   "duration": "24:05",
+   "sec": 1445,
+   "badge": "Audio Essay",
+   "bg": "from-sky-100 to-blue-100"
+  },
+  {
+   "id": "pod-3",
+   "show": "The Stoic Porch",
+   "host": "Prof. Julian Vance",
+   "title": "Montaigne & The Art of Doubt",
+   "duration": "31:40",
+   "sec": 1900,
+   "badge": "Subscriber Pick",
+   "bg": "from-stone-200 to-amber-100"
+  },
+  {
+   "id": "pod-4",
+   "show": "Analog & Frame",
+   "host": "Theo Lindholm",
+   "title": "1970s Studio Tape Magic Explained",
+   "duration": "36:18",
+   "sec": 2178,
+   "badge": "Music & Film",
+   "bg": "from-indigo-100 to-purple-100"
+  }
+ ],
+ "CHAT_THREADS": {
+  "Margins & Meaning Lounge": [
+   {
+    "author": "Clara Vance (Host)",
+    "time": "10:15 AM",
+    "text": "Welcome to this week’s Sunday salon! What book or long essay are you reading right now?"
+   },
+   {
+    "author": "Tariq Mahmood",
+    "time": "10:18 AM",
+    "text": "Re-reading Calvino’s Invisible Cities with a pencil in hand."
+   },
+   {
+    "author": "Nadia Al-Mansoor",
+    "time": "10:22 AM",
+    "text": "Such a timeless book. Every two-page chapter feels like an entire universe."
+   }
+  ],
+  "Silicon & Craft Builders": [
+   {
+    "author": "Marcus Chen (Host)",
+    "time": "09:40 AM",
+    "text": "Show & Tell thread: Drop a link or description of a small tool you built this month!"
+   },
+   {
+    "author": "Devon Brooks",
+    "time": "09:52 AM",
+    "text": "Built a local-first Markdown outliner with zero cloud sync overhead."
+   }
+  ],
+  "Global Macro & Energy": [
+   {
+    "author": "Dr. Aris Thorne (Host)",
+    "time": "Yesterday",
+    "text": "Watching copper inventory levels and grid transformer lead times closely this quarter."
+   }
+  ]
+ },
+ "ACTIVITY_FEED": [
+  {
+   "id": "a1",
+   "type": "like",
+   "text": "Clara Vance liked your reply on \"Why Slow Reading Is Becoming...\"",
+   "time": "18m ago"
+  },
+  {
+   "id": "a2",
+   "type": "sub",
+   "text": "New issue published in Silicon & Craft: \"The Quiet Return of Small Software\"",
+   "time": "4h ago"
+  },
+  {
+   "id": "a3",
+   "type": "restack",
+   "text": "Nadia Al-Mansoor restacked a quote you highlighted in Notes",
+   "time": "6h ago"
+  },
+  {
+   "id": "a4",
+   "type": "chat",
+   "text": "Marcus Chen started a new Subscriber Chat: \"Show & Tell thread\"",
+   "time": "1d ago"
+  }
+ ],
+ "FAQ_ITEMS": [
+  {
+   "q": "How much does it cost to publish on Substack?",
+   "a": "Starting and publishing a newsletter or podcast on Substack is completely free. You can send unlimited emails to unlimited free subscribers at $0 cost. If you turn on paid subscriptions, Substack keeps a 10% platform fee and you keep 90% (minus standard Stripe credit card processing)."
+  },
+  {
+   "q": "Do I own my mailing list and content?",
+   "a": "Yes, 100%. You own your intellectual property, your custom domain, and your complete subscriber email list. You can export your entire subscriber CSV database or migrate away at any time with a single click."
+  },
+  {
+   "q": "Can I publish podcasts and audio essays alongside written articles?",
+   "a": "Absolutely. Every post supports built-in audio voiceovers, and you can host full public or subscriber-only podcasts with private RSS feeds compatible with Apple Podcasts, Spotify, and Overcast."
+  },
+  {
+   "q": "How do readers discover my publication?",
+   "a": "Substack’s built-in discovery engine—including Substack Notes, Bestseller Leaderboards, and Writer Recommendations—drives over 45% of all new free and paid subscriptions across the network."
+  }
+ ]
+}

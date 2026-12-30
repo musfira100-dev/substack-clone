@@ -1,0 +1,23 @@
+<article class="article-row reveal">
+  <div>
+    <div class="meta">
+      <a href="{{ a.publication.get_absolute_url }}" class="row" style="gap:8px">
+        <span class="avatar sm" style="background:{{ a.publication.avatar_color }}">{% if a.publication.avatar %}<img src="{{ a.publication.avatar.url }}" alt="">{% else %}{{ a.publication.initials }}{% endif %}</span>
+        <b style="color:var(--ink)">{{ a.publication.name }}</b>
+      </a>
+      <span>·</span><span>{{ a.published_at|timesince }} ago</span>
+      <span class="tag {% if a.tier == 'Paid' %}paid{% endif %}">{{ a.tier }}</span>
+      <a class="tag" href="{% url 'blog:category' a.category.slug %}">{{ a.category.name }}</a>
+    </div>
+    <a href="{{ a.get_absolute_url }}"><h3>{{ a.title }}</h3>
+      <p class="muted" style="font-size:16px">{{ a.subtitle|truncatechars:170 }}</p></a>
+    <div class="actions">
+      <button data-like="{{ a.id }}"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4.3 6.3a4.5 4.5 0 000 6.4L12 20.4l7.7-7.7a4.5 4.5 0 00-6.4-6.4L12 7.6l-1.3-1.3a4.5 4.5 0 00-6.4 0z"/></svg><span class="count">{{ a.likes }}</span></button>
+      <a href="{{ a.get_absolute_url }}#comments" class="row" style="gap:6px">💬 {{ a.approved_comment_count }}</a>
+      <button data-save="{{ a.id }}">🔖 Save</button>
+      <button data-share="{{ a.get_absolute_url }}">↗ Share</button>
+      <span>{{ a.read_time }} min read{% if a.has_audio %} · 🎧 {{ a.audio_duration }}{% endif %}</span>
+    </div>
+  </div>
+  <a href="{{ a.get_absolute_url }}" class="thumb-wrap"><div class="thumb" style="height:100%;min-height:140px;{{ a.cover_style }}"></div></a>
+</article>

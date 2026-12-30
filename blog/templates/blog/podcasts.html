@@ -1,0 +1,11 @@
+{% extends "blog/base.html" %}
+{% block title %}Podcasts — {{ site.site_name }}{% endblock %}
+{% block content %}
+<section class="page-head"><div class="container"><span class="eyebrow">Listen</span><h1>Podcasts & audio essays</h1></div></section>
+<div class="container" style="padding:40px 0 100px"><div class="grid-3">
+{% for p in podcasts %}<div class="card reveal"><div class="cv-w"><div class="cv" style="height:170px;display:grid;place-items:center;font-size:48px;{% if p.cover_image %}background:url('{{ p.cover_image.url }}') center/cover{% else %}background:{{ p.gradient }}{% endif %}">{% if not p.cover_image %}🎙️{% endif %}</div></div>
+  <div class="in">{% if p.badge %}<span class="tag">{{ p.badge }}</span>{% endif %}<h3>{{ p.title }}</h3><p class="xs muted">{{ p.show }} · {{ p.host }}</p><p class="sm muted" style="margin-top:6px">{{ p.description }}</p>
+  <button class="btn btn-primary btn-sm" style="margin-top:12px" data-podcast data-sec="{{ p.seconds }}" data-title="{{ p.title }}" data-host="{{ p.host }}">▶ Play {{ p.duration }}</button></div></div>
+{% empty %}<div class="empty">No episodes yet.</div>{% endfor %}</div></div>
+{% endblock %}
+{% block miniplayer %}{% include "blog/_miniplayer.html" %}{% endblock %}

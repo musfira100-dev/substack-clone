@@ -1,0 +1,11 @@
+{% extends "blog/base.html" %}
+{% block title %}{{ pub.name }} — {{ site.site_name }}{% endblock %}
+{% block content %}
+<section class="page-head"><div class="container row" style="gap:24px;flex-wrap:wrap">
+  <span class="avatar lg" style="background:{{ pub.avatar_color }}">{% if pub.avatar %}<img src="{{ pub.avatar.url }}" alt="">{% else %}{{ pub.initials }}{% endif %}</span>
+  <div class="grow"><span class="eyebrow">{{ pub.topic }}</span><h1>{{ pub.name }}</h1><p class="muted">By {{ pub.author }} · {{ pub.subscribers_label }}</p><p style="margin-top:8px">{{ pub.bio }}</p></div>
+  <form class="subscribe-form" data-pub="{{ pub.id }}"><input class="field" type="email" placeholder="you@email.com" required><button class="btn btn-primary">Subscribe</button></form>
+</div></section>
+<div class="container" style="padding:20px 0 60px;max-width:900px"><div id="feed">
+  {% for a in articles %}{% include "blog/_article_row.html" %}{% empty %}<div class="empty">No posts yet.</div>{% endfor %}</div></div>
+{% endblock %}
